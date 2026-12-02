@@ -1,0 +1,22 @@
+name: emeron
+description: "Everyday billing, stock, and business records in one place."
+version: 1.0.0+1
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  dio: ^5.4.0
+  intl: ^0.19.0
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.5.18
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

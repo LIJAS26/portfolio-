@@ -1,0 +1,23 @@
+{
+  "name": "byjassim-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Recreation of Jassim PT's portfolio and project showcase (https://byjassim.in/)",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "flutter",
+    "portfolio",
+    "react",
+    "mobile-lead",
+    "tizen",
+    "android-tv",
+    "showcase"
+  ],
+  "author": "Jassim PT (Recreated)",
+  "license": "MIT"
+}
