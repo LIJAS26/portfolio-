@@ -1,0 +1,7 @@
+[build]
+  publish = "byjassim-portfolio/public"
+
+[[redirects]]
+  from = "/projects/*"
+  to = "/index.html"
+  status = 200
